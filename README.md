@@ -1,4 +1,8 @@
-# Quarto Summaries of Papers
+# LD9p21 Repo
+
+See [attie.md](./attie.md) for discussion on pseudoreplication.
+
+## Quarto Summaries of Papers
 
 * [Linkage Disequilibrium paper](#linkage-disequilibrium-paper)
 * [Hierarchical Statistics in Isolated Cardiomyocytes](#hierarchical-statistics-in-isolated-cardiomyocytes)
@@ -63,6 +67,29 @@ Eisner DA (2021). Pseudoreplication in physiology: More means less. Journal of G
 * [Figure 3 Dependence of apparent significance on SD and sample numbers](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7594/7814346/4f208818e241/JGP_202012826_Fig3.jpg)
 
 ## Data Organization in Spreadsheets
+
+Broman and Woo (2018) provide useful guidance on organizing data in spreadsheets.
+Other important aspects include:
+
+* Metadata: information describing the origin of data including
+  * experimental design
+  * Data measurement process
+  * Special cases or situations (temp, issues, etc.)
+  * provenance of data (what steps lead to this data sheet?)
+  * explanation of column names
+* organizing data at scale
+  * Efficient format for machine-reading
+    * RDS and FST for R analysis pipelines
+    * Parquet for broader audience
+  * Organization above the single spreadsheet level
+    * Folders and READMEs
+    * Connection to code pipelines
+  * Written protocols
+    * for within-team alignment
+    * for sharing with public
+* Backups and portability
+  * Access by full team
+  * Access to public
 
 Broman KW, Woo KH (2018). Data Organization in Spreadsheets. The American Statistician, 72(1), 2–10.
 <https://doi.org/10.1080/00031305.2017.1375989>
