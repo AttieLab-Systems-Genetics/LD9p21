@@ -1,7 +1,7 @@
 # SubSample
 
 See abstraction of this material in
-[Subsampling and Pseudoreplication](https://byandell.github.io/DocumentTools/datasci/nested.html).
+[Subsampling and Pseudoreplication](https://byandell.github.io/DocumentTools/datasci/nested/).
 
 Linkage disequilibrium and allelic heterogeneity explain variation in coronary artery disease risk at 9p21 across populations and reduced effect in Africans
 <https://pubmed.ncbi.nlm.nih.gov/42385718/>

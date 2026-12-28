@@ -4,7 +4,7 @@
 
 ### Initial Prompt
 >
-> Using `https://byandell.github.io/DocumentTools/prompts/presentation_prompts.html` develop a comprehensive quarto slide deck for the PDF in folder `data/`. Start by developing a plan broken into stages based on the main sections of this PDF.
+> Using `https://byandell.github.io/DocumentTools/AI/prompts/quarto/` develop a comprehensive quarto slide deck for the PDF in folder `data/`. Start by developing a plan broken into stages based on the main sections of this PDF.
 
 ### Follow-up Refinements
 
